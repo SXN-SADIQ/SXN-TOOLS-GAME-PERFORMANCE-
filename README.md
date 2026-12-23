@@ -1,4 +1,4 @@
-under 350 characters):
+
 🔧 SXN TOOLS by SXN SADIQ ✨ Premium AMOLED Shizuku system tools + Game Booster 🎮 No root needed for core tools 🔓 Root unlocks CPU/GPU performance 👑 Real operations, real results ✅ Android 8.0+, only ~0.78 MB ⬇️
 
 ============================================================
